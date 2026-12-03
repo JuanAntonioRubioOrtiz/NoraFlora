@@ -9,7 +9,29 @@ header {
 }
 
 .header-image {
-    align-items: center;
+    color: white;
+}
+
+.header-image-inner {
+    position: relative;
+}
+
+.header-image-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 90%;
+    text-shadow: 2px 2px #484848;
+}
+
+.header-image-text h1, .header-image-text p {
+    margin: 0;
+}
+
+.header-image-text h1 {
+    margin-bottom: 10px;
 }
 
 .home-image {
@@ -37,12 +59,19 @@ header {
 body {
     margin: 0;
     background-color: #F6F8E7;
+    overflow-x: hidden;
 }
 
 footer {
     margin-top: auto;
     color: black;
     width: 100%;
+}
+
+.footer-box {
+        background-color: #d9ecb8;
+        padding: 2px;
+        padding-left: 10px;
 }
 
 .container {
@@ -129,11 +158,61 @@ a:hover {
 }
 
 .bottom-image-home {
+    display: flex;
     align-items:center;
+    justify-content: center;
     width: 200px;
     height: auto;
     margin: 20px;
     border-radius: 20px;
+}
+
+/* Telefoon weergave */
+
+@media (max-width: 800px) {
+    .vakje img {
+        height: 150px;
+    }
+    .vakje p {
+        font-size: 14px;
+    }
+    .vakje {
+        margin-top: 40px;
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-bottom: -30px;
+    }
+
+    .vakjes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bottom-text-home h1 {
+        text-align: center;
+        font-size: 25px;
+        margin-bottom: -10px;
+    }
+
+    .bottom-text-home {
+        text-align: justify;
+        margin-bottom: 10px;
+        margin-left: 10px;
+        margin-right: 60px
+    }
+
+    .bottom-image-home {
+        height: 300px;
+        margin-left: -40px;
+        width: 300px;
+    }
+
+    .container {
+        font-size: 18px;
+    }
+
+    .header img {
+        width: 80px;
+    }
 }
 
 .Assortiment{
