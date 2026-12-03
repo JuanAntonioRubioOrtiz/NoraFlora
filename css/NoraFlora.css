@@ -246,6 +246,8 @@ a:hover {
     text-align: center;
     font-size: 1.1rem;
 }
+
+/* Contactpagina */
 .NeemContact {
     display: flex;
     justify-content: center;
@@ -261,7 +263,6 @@ a:hover {
 }
 
 /* Contactformulier */
-
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -271,28 +272,46 @@ a:hover {
 
 .contact-form textarea {
     height: 200px;
-    padding: 15px;
+    padding: 25px;
     border: none;
     border-radius: 15px;
     resize: none;
+    width: 350px;
 }
 
 .contact-form input {
-    padding: 15px;
+    padding: 25px;
     border: none;
     border-radius: 10px;
+    width: 350px;
 }
 
 .contact-form button {
-    padding: 15px;
+    padding: 25px;
     border: none;
     border-radius: 30px;
     font-size: 20px;
     cursor: pointer;
+    width: 230px;
+    align-self: center;
 }
 
 .contact-text-form{
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
+    padding: 25px;
+    margin-bottom: 50px;
+    margin-right: 20px;
+}
+
+.contact-text{
+    padding-left: 50px;
+    padding-right: 200px;
+    padding-bottom: 200px:
+    align-self: flex-start;
+}
+
+.contact-information{
+    padding-top: 100px;
 }
