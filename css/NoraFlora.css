@@ -169,7 +169,7 @@ a:hover {
 
 /* Telefoon weergave */
 
-@media (max-width: 800px) {
+@media (max-width: 800px) { /* voor de homepagina */
     .vakje img {
         height: 150px;
     }
@@ -215,6 +215,10 @@ a:hover {
     }
 }
 
+@media (max-width: 800px) { /* voor de homepagina */
+
+}
+
 .Assortiment{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -236,6 +240,8 @@ a:hover {
     width:200px;
     height:200px;
     object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
 }
 .Assortiment figure figcaption{
     margin: 0;
