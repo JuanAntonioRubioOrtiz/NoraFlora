@@ -225,6 +225,11 @@ a:hover {
 }
 
 @media (max-width: 450px) {
+    .home-pagina-bottom {
+        justify-content: center;
+        text-align: left;
+        display:block;
+    }
     .chatbot-window {
         width: calc(100vw - 40px);
     }
