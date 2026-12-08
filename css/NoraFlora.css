@@ -62,11 +62,13 @@ body {
     overflow-x: hidden;
 }
 
-footer {
+.footer-home {
     margin-top: auto;
     color: black;
     width: 100%;
 }
+
+
 
 .footer-box {
         background-color: #d9ecb8;
@@ -321,18 +323,6 @@ a:hover {
     padding-top: 100px;
 }
 
-.footer-contact{
-    display: flex;
-    justify-content: space-around;
-    flex-direction: row-reverse;
-}
-.footer-contact-informatie{
-    margin-left: 10px;
-}
-
-.Openingstijden{
-    align-content: center;
-}
 .contact-text-form-kleur{
     background-color: #30694B;
     margin-top: 20px;
