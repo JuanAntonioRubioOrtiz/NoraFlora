@@ -225,20 +225,15 @@ a:hover {
 }
 
 @media (max-width: 450px) {
-    .home-pagina-bottom {
-        justify-content: center;
-        align-items: center;
-        text-align: left;
-        display:block;
-        padding-top: 1px;
-        margin-bottom: -20px;
+    .bottom-image-home {
+        height: 200px;
+        margin-left: -40px;
+        width: 200px;
     }
 
-    .bottom-image-home{
-        width: 400px;
-        height: 600px;
-        padding-bottom: 20px;
-        border-radius: 20px;
+    .home-pagina-bottom h1 {
+        font-size: 18px;
+        font-weight: bold;
     }
 
     .chatbot-window {
