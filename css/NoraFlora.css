@@ -239,6 +239,10 @@ a:hover {
         font-size: 15px;
     }
 
+    .footer-box {
+        margin-bottom: -13px;
+    }
+
     .chatbot-window {
         width: calc(100vw - 40px);
     }
