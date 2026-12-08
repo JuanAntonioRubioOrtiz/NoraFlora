@@ -270,7 +270,12 @@ a:hover {
     background-color: #30694B;
 }
 
-/* Contactformulier */
+/* Contactpagina */
+.NeemContact {
+    display: flex;
+    justify-content: center;
+}
+
 .contact-form {
     display: flex;
     flex-direction: column;
