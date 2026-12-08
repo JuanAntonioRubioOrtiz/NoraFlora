@@ -255,11 +255,6 @@ a:hover {
 }
 
 /* Contactpagina */
-.NeemContact {
-    display: flex;
-    justify-content: center;
-    color: whitesmoke;
-}
 
 .Assortiment-text{
     margin: 20px;
@@ -275,6 +270,8 @@ a:hover {
     display: flex;
     justify-content: center;
     color: white;
+    padding-top: 15px;
+    margin-bottom: 0;
 }
 
 
@@ -337,4 +334,8 @@ a:hover {
 
 .contact-text-form-kleur{
     background-color: #30694B;
+}
+
+.openingstijden{
+    padding-top: 20px;
 }
