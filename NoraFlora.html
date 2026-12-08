@@ -74,5 +74,46 @@
             <p> &copy; 2024 Nora's Flora. All rights reserved.</p>
         </div>
     </footer>
+
+
+<div class="chatbot">
+    <button class="chatbot-toggle" onclick="toggleChat()">
+        <span>💬</span> Hulp nodig?
+    </button>
+
+    <!-- Chatvenster -->
+    <div class="chatbot-window" id="chatWindow">
+        <div class="chatbot-header">
+            <div>
+                <strong>Nora's Flora AI</strong>
+                <small>Waarmee kan ik je helpen?</small>
+            </div>
+            <button onclick="toggleChat()">×</button>
+        </div>
+
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="bot-message">
+                Hoi! 🌷 Welkom bij Nora's Flora.
+                Waarmee kan ik je helpen?
+            </div>
+        </div>
+
+        <form class="chatbot-input" onsubmit="sendMessage(event)">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Typ je bericht..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit">➤</button>
+        </form>
+    </div>
+</div>
+
+<script src="chatbot.js"></script>
+</body>
+</html>
+
 </body>
 </html>
