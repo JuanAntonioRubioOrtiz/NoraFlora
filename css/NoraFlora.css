@@ -320,18 +320,6 @@ a:hover {
     padding-top: 100px;
 }
 
-.footer{
-    display: flex;
-    justify-content: space-around;
-    flex-direction: row-reverse;
-}
-.footer-contact{
-    margin-left: 10px;
-}
-
-.Openingstijden{
-    align-content: center;
-}
 .contact-text-form-kleur{
     background-color: #30694B;
     margin-top: 20px;
