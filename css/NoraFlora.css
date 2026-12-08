@@ -308,7 +308,6 @@ a:hover {
     flex-direction: row;
     justify-content: space-between;
     padding: 25px;
-    margin-bottom: 50px;
     margin-right: 20px;
     gap: 50px;
 }
@@ -324,6 +323,4 @@ a:hover {
 
 .contact-text-form-kleur{
     background-color: #30694B;
-    margin-top: 20px;
-    margin-bottom: 20px;
 }
