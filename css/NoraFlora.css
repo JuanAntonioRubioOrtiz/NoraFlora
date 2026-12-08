@@ -314,18 +314,19 @@ a:hover {
 .contact-text{
     padding-left: 50px;
     align-self: flex-start;
+    color: white;
 }
 
 .contact-information{
     padding-top: 100px;
 }
 
-.footer{
+.footer-contact{
     display: flex;
     justify-content: space-around;
     flex-direction: row-reverse;
 }
-.footer-contact{
+.footer-contact-informatie{
     margin-left: 10px;
 }
 
