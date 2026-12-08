@@ -314,6 +314,7 @@ a:hover {
 .contact-text{
     padding-left: 50px;
     align-self: flex-start;
+    color: white;
 }
 
 .contact-information{
