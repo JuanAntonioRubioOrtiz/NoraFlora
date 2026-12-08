@@ -233,7 +233,10 @@ a:hover {
 
     .home-pagina-bottom h1 {
         font-size: 18px;
-        font-weight: bold;
+    }
+
+    .home-pagina-bottom p {
+        font-size: 15px;
     }
 
     .chatbot-window {
