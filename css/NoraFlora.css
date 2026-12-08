@@ -305,15 +305,32 @@ a:hover {
     padding: 25px;
     margin-bottom: 50px;
     margin-right: 20px;
+    gap: 50px;
 }
 
 .contact-text{
     padding-left: 50px;
-    padding-right: 200px;
-    padding-bottom: 200px;
     align-self: flex-start;
 }
 
 .contact-information{
     padding-top: 100px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+}
+.footer-contact{
+    margin-left: 10px;
+}
+
+.Openingstijden{
+    align-content: center;
+}
+.contact-text-form-kleur{
+    background-color: #30694B;
+    margin-top: 20px;
+    margin-bottom: 20px;
 }
