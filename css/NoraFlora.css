@@ -171,87 +171,6 @@ a:hover {
     border-radius: 20px;
 }
 
-/* Telefoon weergave */
-
-@media (max-width: 800px) { /* voor de homepagina */
-    header{
-        justify-content: center;
-        flex-direction: column;
-        gap: 15px;
-    }
-    .vakje img {
-        height: 150px;
-    }
-    .vakje p {
-        font-size: 14px;
-    }
-    .vakje {
-        margin-top: 40px;
-        margin-left: 10px;
-        margin-right: 10px;
-        margin-bottom: -30px;
-    }
-
-    .vakjes {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .Assortiment {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .bottom-text-home h1 {
-        text-align: center;
-        font-size: 25px;
-        margin-bottom: -10px;
-    }
-
-    .bottom-text-home {
-        text-align: justify;
-        margin-bottom: 10px;
-        margin-left: 10px;
-        margin-right: 60px
-    }
-
-    .bottom-image-home {
-        height: 300px;
-        margin-left: -40px;
-        width: 300px;
-    }
-
-    .container {
-        font-size: 18px;
-    }
-
-    .header img {
-        width: 80px;
-    }
-}
-
-@media (max-width: 450px) {
-    .bottom-image-home {
-        height: 200px;
-        margin-left: -40px;
-        width: 200px;
-    }
-
-    .home-pagina-bottom h1 {
-        font-size: 18px;
-    }
-
-    .home-pagina-bottom p {
-        font-size: 15px;
-    }
-
-    .footer-box {
-        margin-bottom: -13px;
-    }
-
-    .chatbot-window {
-        width: calc(100vw - 40px);
-    }
-}
-
 /* Assortiment */
 .Assortiment{
     display: grid;
@@ -384,4 +303,85 @@ a:hover {
 
 .contact-footer{
     margin-top: 20px;
+}
+
+/* Telefoon weergave */
+
+@media (max-width: 800px) { /* voor de homepagina */
+    header{
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .vakje img {
+        height: 150px;
+    }
+    .vakje p {
+        font-size: 14px;
+    }
+    .vakje {
+        margin-top: 40px;
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-bottom: -30px;
+    }
+
+    .vakjes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Assortiment {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bottom-text-home h1 {
+        text-align: center;
+        font-size: 25px;
+        margin-bottom: -10px;
+    }
+
+    .bottom-text-home {
+        text-align: justify;
+        margin-bottom: 10px;
+        margin-left: 10px;
+        margin-right: 60px
+    }
+
+    .bottom-image-home {
+        height: 300px;
+        margin-left: -40px;
+        width: 300px;
+    }
+
+    .container {
+        font-size: 18px;
+    }
+
+    .header img {
+        width: 80px;
+    }
+}
+
+@media (max-width: 450px) {
+    .bottom-image-home {
+        height: 200px;
+        margin-left: -40px;
+        width: 200px;
+    }
+
+    .home-pagina-bottom h1 {
+        font-size: 18px;
+    }
+
+    .home-pagina-bottom p {
+        font-size: 15px;
+    }
+
+    .footer-box {
+        margin-bottom: -13px;
+    }
+
+    .chatbot-window {
+        width: calc(100vw - 40px);
+    }
 }
