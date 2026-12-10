@@ -196,6 +196,10 @@ a:hover {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .Assortiment {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .bottom-text-home h1 {
         text-align: center;
         font-size: 25px;
@@ -278,7 +282,12 @@ a:hover {
 }
 
 .Assortiment-text{
-    margin: 20px;
+    padding: 20px;
+    color: white;
+    background-color: #30694B;
+    border-top: 10px solid #d9ecb8;
+    border-bottom: 10px solid #d9ecb8;
+    margin-bottom: 10px;
 }
 .Assortiment-text h3{
     margin-bottom: 0;
