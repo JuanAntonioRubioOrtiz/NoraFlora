@@ -246,11 +246,20 @@ a:hover {
 .contact-form button {
     padding: 25px;
     border: none;
-    border-radius: 30px;
+    border-radius: 15px;
     font-size: 20px;
     cursor: pointer;
     width: 230px;
     align-self: center;
+    color: #30694B;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    background-color: #d9ecb8;
+    margin: 2px;
+}
+
+.contact-form button:hover {
+    background-color: rgb(181, 197, 153);
 }
 
 .contact-text-form{
@@ -263,8 +272,7 @@ a:hover {
 }
 
 .contact-text{
-    padding-left: 50px;
-    align-self: flex-start;
+    align-self: center;
     color: white;
 }
 
@@ -274,7 +282,7 @@ a:hover {
 
 .contact-text-form-kleur{
     background-color: #30694B;
-    border-top: 20px solid #d9ecb8;
+    border-top: 25px solid #d9ecb8;
 }
 
 .openingstijden{
@@ -344,6 +352,26 @@ a:hover {
         padding: 25px;
         margin-right: 20px;
         gap: 50px;
+    }
+    .contact-form button {
+        padding: 25px;
+        margin-left: 20px;
+        font-size: 18px;
+        cursor: pointer;
+        width: 100%;
+        align-self: center;
+    }
+    .contact-form textarea {
+        height: 200px;
+        padding: 10px;
+        border: none;
+        border-radius: 15px;
+        width: 100%;
+    }
+    .contact-form input {
+        padding: 10px;
+        border-radius: 10px;
+        width: 100%;
     }
 }
 
