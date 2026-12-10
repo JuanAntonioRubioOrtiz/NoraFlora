@@ -62,14 +62,6 @@ body {
     overflow-x: hidden;
 }
 
-.footer-home {
-    margin-top: auto;
-    color: black;
-    width: 100%;
-}
-
-
-
 .footer-box {
         background-color: #d9ecb8;
         padding: 2px;
@@ -171,6 +163,136 @@ a:hover {
     border-radius: 20px;
 }
 
+/* Assortiment */
+.Assortiment{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #30694B;
+}
+
+.assortiment-body{
+    background-color: #d9ecb8;
+}
+
+.Assortiment figure{
+    width: 200px;
+    text-align: center;
+    background-color: #d9ecb8; 
+    border-radius: 12px;
+}
+
+.Assortiment figure img{
+    width:200px;
+    height:200px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.Assortiment figure figcaption{
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.Assortiment-text{
+    padding: 15px;
+    color: white;
+    background-color: #30694B;
+    border-top: 25px solid #d9ecb8;
+    border-bottom: 25px solid #d9ecb8;
+}
+
+.Assortiment-text h1 {
+    margin-bottom: -5px;
+}
+
+/* Contactpagina */
+.NeemContact {
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding-top: 15px;
+    margin-bottom: 0;
+}
+
+.contact-text h3 {
+    margin-bottom: 10px;
+    margin-top: 1px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+}
+
+.contact-form textarea {
+    height: 200px;
+    padding: 25px;
+    border: none;
+    border-radius: 15px;
+    resize: none;
+    width: 350px;
+}
+
+.contact-form input {
+    padding: 25px;
+    border: none;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.contact-form button {
+    padding: 25px;
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    width: 230px;
+    align-self: center;
+    color: #30694B;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    background-color: #d9ecb8;
+    margin: 2px;
+}
+
+.contact-form button:hover {
+    background-color: rgb(181, 197, 153);
+}
+
+.contact-text-form{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 25px;
+    margin-right: 20px;
+    gap: 50px;
+}
+
+.contact-text{
+    align-self: center;
+    color: white;
+}
+
+.contact-information{
+    padding-top: 25px;
+}
+
+.contact-text-form-kleur{
+    background-color: #30694B;
+    border-top: 25px solid #d9ecb8;
+}
+
+.openingstijden{
+    padding-top: 20px;
+}
+
 /* Telefoon weergave */
 
 @media (max-width: 800px) { /* voor de homepagina */
@@ -226,6 +348,35 @@ a:hover {
     .header img {
         width: 80px;
     }
+
+    .contact-text-form{
+        display: block;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 25px;
+        margin-right: 20px;
+        gap: 50px;
+    }
+    .contact-form button {
+        padding: 25px;
+        margin-left: 20px;
+        font-size: 18px;
+        cursor: pointer;
+        width: 100%;
+        align-self: center;
+    }
+    .contact-form textarea {
+        height: 200px;
+        padding: 10px;
+        border: none;
+        border-radius: 15px;
+        width: 100%;
+    }
+    .contact-form input {
+        padding: 10px;
+        border-radius: 10px;
+        width: 100%;
+    }
 }
 
 @media (max-width: 450px) {
@@ -251,6 +402,7 @@ a:hover {
         width: calc(100vw - 40px);
     }
 }
+<<<<<<< HEAD
 
 /* Assortiment */
 .Assortiment{
@@ -392,3 +544,5 @@ a:hover {
 .contact-footer{
     margin-top: 20px;
 }
+=======
+>>>>>>> 31533c37223d730b0661108e9b83ceb4bfb2d228
