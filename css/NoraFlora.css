@@ -248,7 +248,7 @@ a:hover {
     }
 }
 
-
+/* Assortiment */
 .Assortiment{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -276,8 +276,6 @@ a:hover {
     text-align: center;
     font-size: 1.1rem;
 }
-
-/* Contactpagina */
 
 .Assortiment-text{
     margin: 20px;
