@@ -231,12 +231,8 @@ a:hover {
   display: flex;
   justify-content: center;
   color: white;
-  padding-top: 15px;
+  padding-top: 20px;
   margin-bottom: 0;
-}
-
-#contact-body {
-  background-color: rgb(217, 237, 180);
 }
 
 .contact-text h3 {
@@ -247,15 +243,18 @@ a:hover {
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 50px;
-  max-width: 500px;
+  gap: 15px;
   padding-top: 20px;
   padding-right: 50px;
+  textarea,
+  input {
+    font-size: 15px;
+  }
 }
 
 .contact-form textarea {
   height: 200px;
-  padding: 25px;
+  padding: 20px;
   border: none;
   border-radius: 15px;
   resize: none;
@@ -263,20 +262,32 @@ a:hover {
 }
 
 .contact-form input {
-  padding: 25px;
+  padding: 20px;
   border: none;
   border-radius: 10px;
   width: 350px;
 }
 
+.contact-form select {
+  font-size: 15px;
+  padding: 20px;
+  background-color: white;
+  border: none;
+  height: 50px;
+  width: 390px;
+  border-radius: 10px;
+}
+
 .contact-form button {
   padding: 25px;
   border: none;
-  border-radius: 30px;
+  border-radius: 20px;
   font-size: 20px;
   cursor: pointer;
-  width: 230px;
+  width: 390px;
   align-self: center;
+  color: black;
+  background-color: #d9ecb8;
 }
 
 .contact-text-form {
@@ -286,6 +297,7 @@ a:hover {
   padding-bottom: 25px;
 
   margin-right: 20px;
+  margin-left: 20px;
   gap: 150px;
 }
 
@@ -294,29 +306,60 @@ a:hover {
   padding-left: 50px;
   align-self: flex-start;
   color: white;
+  #info-tekst {
+    margin-top: -50px;
+    margin-left: -50px;
+    margin-right: 10px;
+    font-size: 20px;
+  }
   p {
-    font-size: 25px;
+    font-size: 20px;
+  }
+
+  ul {
+    list-style: none;
+    font-size: 20px;
+  }
+
+  ul p {
+    margin-left: -90px;
   }
 }
 
 .contact-information {
   padding-top: 25px;
+  h3 {
+    margin-left: -52px;
+    font-size: 25px;
+  }
+  p {
+    margin-left: -52px;
+  }
 }
 
 .contact-text-form-kleur {
+  border-top: 10px solid #d9ecb8;
   background-color: #30694b;
 }
 
 .openingstijden {
   padding-top: 50px;
   padding-bottom: 10px;
+  margin-left: -52px;
   font-size: 25px;
 }
 
 .contact-footer {
+  background-color: #d9ecb8;
   margin-top: 20px;
+  div {
+    margin-left: 10px;
+  }
 }
 
+#contact-body {
+  background-color: #d9ecb8;
+}
 /* Telefoon weergave */
 
 @media (max-width: 800px) {
@@ -366,8 +409,53 @@ a:hover {
     font-size: 18px;
   }
 
+  .container {
+    font-size: 18px;
+  }
+
   .header img {
     width: 80px;
+  }
+
+  .contact-form {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    input,
+    textarea {
+      width: 100%;
+    }
+    button,
+    select {
+      width: 108%;
+    }
+    width: 100%;
+  }
+}
+
+@media (max-width: 1000px) {
+  .contact-text-form {
+    display: block;
+    padding-bottom: 25px;
+  }
+
+  .contact-form {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    padding-right: 0;
+  }
+  .contact-form {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    input,
+    textarea {
+      width: 100%;
+    }
+    button,
+    select {
+      width: 108%;
+    }
+    width: 60%;
   }
 }
 
@@ -392,5 +480,19 @@ a:hover {
 
   .chatbot-window {
     width: calc(100vw - 40px);
+  }
+
+  .contact-form {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    input,
+    textarea {
+      width: 100%;
+    }
+    button,
+    select {
+      width: 108%;
+    }
+    width: 90%;
   }
 }
