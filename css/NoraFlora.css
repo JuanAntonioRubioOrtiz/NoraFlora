@@ -177,6 +177,7 @@ a:hover {
   gap: 20px;
   margin: 0 auto;
   background-color: #30694b;
+  justify-items: center;
 }
 @media (max-width: 800px) {
   .Assortiment {
@@ -186,7 +187,6 @@ a:hover {
 @media (max-width: 500px) {
   .Assortiment {
     grid-template-columns: 1fr;
-    justify-items: center;
   }
 }
 .Assortiment figure {
@@ -194,6 +194,8 @@ a:hover {
   text-align: center;
   background-color: #d9ecb8;
   border-radius: 12px;
+  margin-top: 30px;
+  margin-bottom: 30px;
 }
 .Assortiment figure img {
   width: 14rem;
